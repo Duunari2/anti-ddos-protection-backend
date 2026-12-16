@@ -10,6 +10,8 @@ The reverse php-shell is not working at this time, i need to fix it when got the
 
 This writeup was for noobs to make sense about learning of reverse engineering you could start Lena101 reverse engineering tutorials and run them in sandbox mode by installing windows xp to the machine main os.
 
+<IMG SRC="https://datat.freehostia.com/frozen_bytes.jpg">
+
 Then download ollydbg and follow the instructions or just watch the videos. Thats the basics of reverse engineering.
 
 You could use time back machine and scope to the url tuts4you.com or try your luck via search engine like duckduckgo.com, google is not good search engine i can say what i think.
